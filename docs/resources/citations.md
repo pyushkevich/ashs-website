@@ -24,8 +24,15 @@ If you use HyperASHS, please cite:
 
 Each HyperASHS model also lists the papers describing its segmentation protocol. Run `hrashs desc <model_id>` to see them, and please cite them as well:
 
-- **PMC_Atlas and PMC_T1_Atlas:** Yushkevich et al., 2015 and Xie et al., 2019 (below), and Sadeghpour N., et al. Developing an anatomically valid segmentation protocol for anterior regions of the medial temporal lobe for neurodegenerative diseases. *Hippocampus* 35(5):e70027, 2025.
-- **HSG_Body_Atlas** ([HSG harmonized protocol](https://hippocampalsubfields.com/)): Daugherty A.M., Carr V., Canada K.L., et al. Harmonized Protocol for Subfield Segmentation in the Hippocampal Body on High-Resolution In Vivo MRI From the Hippocampal Subfields Group (HSG). *Hippocampus* 36(2):e70073, 2026. [doi:10.1002/hipo.70073](https://doi.org/10.1002/hipo.70073)
+Please cite these additional papers when using the **PMC_Atlas and ASHS-PMC-T1** atlases:
+
+- Xie L, Wisse LEM, Pluta J, de Flores R, Piskin V, Manjón JV, Wang H, Das SR, Ding SL, Wolk DA, Yushkevich PA. Automated segmentation of medial temporal lobe subregions on in vivo T1-weighted MRI in early stages of Alzheimer's disease. *Human Brain Mapping* 40(12):3431–3451, 2019.
+- Wuestefeld, A., Pichet Binette, A., van Westen, D. et al. Medial temporal lobe atrophy patterns in early-versus late-onset amnestic Alzheimer’s disease. *Alz Res Therapy* 16:204, 2024. 
+- Sadeghpour N., et al. Developing an anatomically valid segmentation protocol for anterior regions of the medial temporal lobe for neurodegenerative diseases. *Hippocampus* 35(5):e70027, 2025.
+
+Please cite these papers when using the **HSG_Body_Atlas** ([HSG harmonized protocol](https://hippocampalsubfields.com/)):
+
+- Daugherty A.M., Carr V., Canada K.L., et al. Harmonized Protocol for Subfield Segmentation in the Hippocampal Body on High-Resolution In Vivo MRI From the Hippocampal Subfields Group (HSG). *Hippocampus* 36(2):e70073, 2026. [doi:10.1002/hipo.70073](https://doi.org/10.1002/hipo.70073)
 
 ## ASHS Classic
 
@@ -35,9 +42,10 @@ Please cite this paper for the ASHS software and the **UPenn PMC atlas**:
 
 Please cite these papers when using the **ASHS-PMC-T1 atlas**:
 
-- Xie L, Wisse LEM, Manjón JV, Wang H, Das SR, Wolk DA, Yushkevich PA. [Accounting for the Confound of Meninges in Segmenting Entorhinal and Perirhinal Cortices in T1-weighted MRI.](https://link.springer.com/chapter/10.1007/978-3-319-46723-8_65) *Medical Image Computing and Computer-Assisted Intervention – MICCAI 2016*, pp. 564–571. Springer International Publishing.
 - Xie L, Wisse LEM, Pluta J, de Flores R, Piskin V, Manjón JV, Wang H, Das SR, Ding SL, Wolk DA, Yushkevich PA. Automated segmentation of medial temporal lobe subregions on in vivo T1-weighted MRI in early stages of Alzheimer's disease. *Human Brain Mapping* 40(12):3431–3451, 2019.
-
+- Wuestefeld, A., Pichet Binette, A., van Westen, D. et al. Medial temporal lobe atrophy patterns in early-versus late-onset amnestic Alzheimer’s disease. *Alz Res Therapy* 16:204, 2024. 
+- Sadeghpour N., et al. Developing an anatomically valid segmentation protocol for anterior regions of the medial temporal lobe for neurodegenerative diseases. *Hippocampus* 35(5):e70027, 2025.
+ 
 Please cite this paper when using the **7T Utrecht atlas**:
 
 - Wisse LE, Kuijf HJ, Honingh AM, Wang H, Pluta JB, Das SR, Wolk DA, Zwanenburg JJ, Yushkevich PA and Geerlings MI. Automated hippocampal subfield segmentation at 7T MRI. *American Journal of Neuroradiology* 37(6):1050–1057, 2016. [PubMed 26846925](https://www.ncbi.nlm.nih.gov/pubmed/26846925)
