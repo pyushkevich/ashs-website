@@ -24,15 +24,16 @@ If you use HyperASHS, please cite:
 
 Each HyperASHS model also lists the papers describing its segmentation protocol. Run `hrashs desc <model_id>` to see them, and please cite them as well:
 
-Please cite these additional papers when using the **PMC_Atlas and ASHS-PMC-T1** atlases:
+Please cite these additional papers when using the **PMC_Atlas and ASHS-PMC-T1** atlases in **HyperASHS**:
 
 - Xie L, Wisse LEM, Pluta J, de Flores R, Piskin V, Manjón JV, Wang H, Das SR, Ding SL, Wolk DA, Yushkevich PA. Automated segmentation of medial temporal lobe subregions on in vivo T1-weighted MRI in early stages of Alzheimer's disease. *Human Brain Mapping* 40(12):3431–3451, 2019.
 - Wuestefeld, A., Pichet Binette, A., van Westen, D. et al. Medial temporal lobe atrophy patterns in early-versus late-onset amnestic Alzheimer’s disease. *Alz Res Therapy* 16:204, 2024. 
 - Sadeghpour N., et al. Developing an anatomically valid segmentation protocol for anterior regions of the medial temporal lobe for neurodegenerative diseases. *Hippocampus* 35(5):e70027, 2025.
 
-Please cite these papers when using the **HSG_Body_Atlas** ([HSG harmonized protocol](https://hippocampalsubfields.com/)):
+Please cite these papers when using the **HSG_Body_Atlas** ([HSG harmonized protocol](https://hippocampalsubfields.com/)) in **HyperASHS**:
 
 - Daugherty A.M., Carr V., Canada K.L., et al. Harmonized Protocol for Subfield Segmentation in the Hippocampal Body on High-Resolution In Vivo MRI From the Hippocampal Subfields Group (HSG). *Hippocampus* 36(2):e70073, 2026. [doi:10.1002/hipo.70073](https://doi.org/10.1002/hipo.70073)
+- Olsen RK, Carr VA, Daugherty AM, et al. Progress update from the Hippocampal Subfields Group. Alzheimers Dement (Amst). 2019 Jun 13;11:439-449. [doi: 10.1016/j.dadm.2019.04.001](https://doi.org/10.1016/j.dadm.2019.04.001).
 
 ## ASHS Classic
 
